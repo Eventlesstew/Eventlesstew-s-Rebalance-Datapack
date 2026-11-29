@@ -1,0 +1,28 @@
+{
+    "modifier": "event_rebalance:apply_rebalance",
+    "pools": [
+        {
+            "entries": [
+                {
+                    "type": "item",
+                    "name": "lingering_potion",
+                    "modifier": [
+                        {
+                            "type": "set_count",
+                            "count": {
+                                "type": "uniform",
+                                "max": 3,
+                                "min": 1
+                            }
+                        },
+                        {
+                            "type": "set_potion",
+                            "id": "poison"
+                        }
+                    ]
+                }
+            ],
+            "rolls": 1
+        }
+    ]
+}

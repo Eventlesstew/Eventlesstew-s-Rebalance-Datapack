@@ -48,7 +48,8 @@
     "block.minecraft.black_shulker_box": "Black Portal Box",
     "block.minecraft.end_rod": "Light Rod",
     
-    "item.minecraft.experience_bottle": "Potion of Mending",
+    "item.minecraft.ink_sac": "Ink",
+    "item.minecraft.glow_ink_sac":"Phosphor",
 
     "block.minecraft.deepslate_copper_ore":"Block of Rose Gold",
     "block.minecraft.petrified_oak_slab":"Plated Stone",
@@ -1200,12 +1201,15 @@
 
     "subtitles.item.hammer.swing": "Hammer Swings",
     "subtitles.item.magnet.pull": "Magnet Pulls",
+    "subtitles.item.glow_ink_sac.use": "Phosphor splotches",
+    "subtitles.item.ink_sac.use": "Ink splotches",
     
     "subtitles.block.torchflower.glowing":"Torchflower applies Glowing",
     "subtitles.block.pitcher_plant.glowing":"Pitcher Plant applies Night Vision",
     "subtitles.block.eyeblossom.darkness":"Eyeblossom inflicted Darkness",
     
     "subtitles.entity.creaking.darkness":"Creaking inflicted Darkness",
+    "subtitles.entity.glow_squid.squirt": "Glow Squid shoots phosphor",
 
     "subtitles.enchant.brutality": "Brutal Attack",
     "subtitles.enchant.power.melee": "Powered Attack",

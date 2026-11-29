@@ -89,6 +89,33 @@
                 "processors": "structure_rework:jungle_temple/age",
                 "projection": "rigid"
             }
+        },
+        {
+            "weight": 1,
+            "element": {
+                "element_type": "single_pool_element",
+                "location": "structure_rework:jungle_temple/decor/glow_lichen_1",
+                "processors": "structure_rework:jungle_temple/age",
+                "projection": "rigid"
+            }
+        },
+        {
+            "weight": 1,
+            "element": {
+                "element_type": "single_pool_element",
+                "location": "structure_rework:jungle_temple/decor/glow_lichen_2",
+                "processors": "structure_rework:jungle_temple/age",
+                "projection": "rigid"
+            }
+        },
+        {
+            "weight": 1,
+            "element": {
+                "element_type": "single_pool_element",
+                "location": "structure_rework:jungle_temple/decor/glow_lichen_3",
+                "processors": "structure_rework:jungle_temple/age",
+                "projection": "rigid"
+            }
         }
     ],
     "fallback": "structure_rework:jungle_temple/decor"

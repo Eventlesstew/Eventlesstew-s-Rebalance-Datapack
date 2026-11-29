@@ -1,0 +1,12 @@
+{
+    "type": "any_of",
+    "terms": [
+        {
+            "type": "minecraft:match_tool",
+            "predicate": {
+                "items": "minecraft:shears"
+            }
+        },
+        "tool/can_silk_touch"
+    ]
+}
