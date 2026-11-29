@@ -52,7 +52,7 @@
                     "damage_type": "event_rebalance:dagger",
                     "weapon": {
                         "item_damage_per_attack": 1,
-                        "disable_blocking_for_seconds": 0.5
+                        "disable_blocking_for_seconds": 1
                     },
                     "attack_animation": {
                         "type": "stab",

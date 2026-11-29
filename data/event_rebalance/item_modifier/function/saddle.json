@@ -1,0 +1,11 @@
+{
+    "type": "sequence",
+    "functions": [
+        {
+            "type": "set_enchantments",
+            "enchantments": {
+                "event_rebalance:function/test": 1
+            }
+        }
+    ]
+}

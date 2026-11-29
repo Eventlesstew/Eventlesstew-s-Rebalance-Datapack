@@ -29,13 +29,6 @@
                         "attribute": "attack_speed",
                         "amount": -2.8,
                         "operation": "add_value"
-                    },
-                    {
-                        "slot": "mainhand",
-                        "id": "balance",
-                        "attribute": "block_interaction_range",
-                        "amount": 1,
-                        "operation": "add_value"
                     }
                 ]
             },
@@ -61,7 +54,7 @@
                     "tool": {
                         "rules": [
                             {
-                                "blocks": "#event_rebalance:pickaxe_power_3",
+                                "blocks": "#event_rebalance:pickaxe_power_2",
                                 "speed": 1.5,
                                 "correct_for_drops": false
                             },
@@ -109,22 +102,12 @@
                         ]
                     },
                     {
-                        "translate": "2 ",
+                        "translate": "1 ",
                         "italic": false,
                         "color": "gold",
                         "extra": [
                             {
                                 "translate": "attribute.name.mining_power.pickaxe"
-                            }
-                        ]
-                    },
-                    {
-                        "translate": "+1 ",
-                        "italic": false,
-                        "color": "gold",
-                        "extra": [
-                            {
-                                "translate": "attribute.name.block_interaction_range"
                             }
                         ]
                     }

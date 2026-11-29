@@ -61,7 +61,7 @@
                     "tool": {
                         "rules": [
                             {
-                                "blocks": "#event_rebalance:pickaxe_power_4",
+                                "blocks": "#event_rebalance:pickaxe_power_3",
                                 "speed": 4.0,
                                 "correct_for_drops": false
                             },
@@ -109,7 +109,7 @@
                         ]
                     },
                     {
-                        "translate": "3 ",
+                        "translate": "2 ",
                         "italic": false,
                         "color": "gold",
                         "extra": [

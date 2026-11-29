@@ -6,6 +6,7 @@
         "iron_door",
         "iron_trapdoor",
         "raw_iron_block",
-        "#iron_ores"
+        "#iron_ores",
+        "#event_rebalance:custom_block/magnium_block"
     ]
 }

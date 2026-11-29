@@ -10,8 +10,20 @@
             {
                 "type": "set_components",
                 "components": {
-                    "block_transformer": "event_rebalance:handsaw"
+                    "block_transformer": "event_rebalance:handsaw",
+                    "enchantment_glint_override": false
                 }
+            },
+            {
+                "type": "sequence",
+                "functions": [
+                    {
+                        "type": "set_enchantments",
+                        "enchantments": {
+                            "silk_touch": 1
+                        }
+                    }
+                ]
             }
         ]
     }

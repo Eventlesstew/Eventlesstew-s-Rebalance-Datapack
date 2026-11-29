@@ -1,1 +1,2 @@
-item replace entity @s saddle with saddle[enchantments={"event_rebalance:function/test":1}] 1
+item replace entity @s saddle with saddle 1
+item modify entity @s saddle event_rebalance:function/saddle

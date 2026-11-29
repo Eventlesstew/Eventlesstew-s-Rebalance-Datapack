@@ -55,7 +55,7 @@
                         "rules": [
                             {
                                 "blocks": "#mineable/shears",
-                                "speed": 6,
+                                "speed": 12,
                                 "correct_for_drops": true
                             }
                         ]
@@ -87,7 +87,7 @@
                         ]
                     },
                     {
-                        "translate": "6 ",
+                        "translate": "12 ",
                         "italic": false,
                         "color": "gold",
                         "extra": [

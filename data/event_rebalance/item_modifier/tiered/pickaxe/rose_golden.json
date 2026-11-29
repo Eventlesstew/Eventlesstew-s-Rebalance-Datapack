@@ -61,14 +61,9 @@
                     "tool": {
                         "rules": [
                             {
-                                "blocks": "#event_rebalance:pickaxe_power_5",
+                                "blocks": "#event_rebalance:pickaxe_power_4",
                                 "speed": 6.0,
                                 "correct_for_drops": false
-                            },
-                            {
-                                "blocks": "#event_rebalance:obsidian",
-                                "speed": 48,
-                                "correct_for_drops": true
                             },
                             {
                                 "blocks": "#mineable/pickaxe",
@@ -114,7 +109,7 @@
                         ]
                     },
                     {
-                        "translate": "4 ",
+                        "translate": "3 ",
                         "italic": false,
                         "color": "gold",
                         "extra": [

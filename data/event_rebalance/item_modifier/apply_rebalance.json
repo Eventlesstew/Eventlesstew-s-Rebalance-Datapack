@@ -163,6 +163,7 @@
             "event_rebalance:base/fishing_rod",
             "event_rebalance:base/flint_and_steel",
             "event_rebalance:base/handsaw",
+            "event_rebalance:base_manual/handsaw",
             "event_rebalance:base/mace",
             "event_rebalance:base/shears",
             "event_rebalance:base/trident",

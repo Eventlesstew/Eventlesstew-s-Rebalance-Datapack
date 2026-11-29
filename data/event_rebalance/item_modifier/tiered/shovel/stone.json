@@ -29,6 +29,13 @@
                         "attribute": "attack_speed",
                         "amount": -3,
                         "operation": "add_value"
+                    },
+                    {
+                        "slot": "mainhand",
+                        "id": "balance",
+                        "attribute": "block_interaction_range",
+                        "amount": 1,
+                        "operation": "add_value"
                     }
                 ]
             },
@@ -93,6 +100,16 @@
                         "extra": [
                             {
                                 "translate": "attribute.name.mining_speed.shovel"
+                            }
+                        ]
+                    },
+                    {
+                        "translate": "+1 ",
+                        "italic": false,
+                        "color": "gold",
+                        "extra": [
+                            {
+                                "translate": "attribute.name.block_interaction_range"
                             }
                         ]
                     }

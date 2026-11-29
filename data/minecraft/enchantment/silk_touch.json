@@ -21,8 +21,8 @@
     "per_level_above_first": 0
   },
   "slots": [
-    "mainhand"
+    "any"
   ],
-  "supported_items": "#event_rebalance:custom_item/handsaw",
+  "supported_items": "saddle",
   "weight": 1
 }

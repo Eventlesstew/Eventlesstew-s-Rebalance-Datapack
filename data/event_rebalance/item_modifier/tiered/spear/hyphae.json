@@ -22,14 +22,14 @@
                         "slot": "mainhand",
                         "id": "balance",
                         "attribute": "attack_damage",
-                        "amount": 3,
+                        "amount": 4,
                         "operation": "add_value"
                     },
                     {
                         "slot": "mainhand",
                         "id": "balance",
                         "attribute": "attack_speed",
-                        "amount": -2.9,
+                        "amount": -3,
                         "operation": "add_value"
                     }
                 ]
@@ -101,7 +101,7 @@
                 "mode": "append",
                 "lore": [
                     {
-                        "translate": "4 ",
+                        "translate": "5 ",
                         "italic": false,
                         "color": "#1aa819",
                         "extra": [
@@ -111,7 +111,7 @@
                         ]
                     },
                     {
-                        "translate": "1.1 ",
+                        "translate": "1 ",
                         "italic": false,
                         "color": "#1aa819",
                         "extra": [
