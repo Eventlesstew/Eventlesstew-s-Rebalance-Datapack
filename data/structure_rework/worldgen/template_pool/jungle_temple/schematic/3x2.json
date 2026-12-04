@@ -4,7 +4,7 @@
             "weight": 1,
             "element": {
                 "element_type": "single_pool_element",
-                "location": "structure_rework:jungle_temple/schematic/pieces/3x2/chest",
+                "location": "structure_rework:jungle_temple/schematic/pieces/3x2/treasure/chest",
                 "processors": "structure_rework:jungle_temple/age",
                 "projection": "rigid"
             }
@@ -13,7 +13,7 @@
             "weight": 1,
             "element": {
                 "element_type": "single_pool_element",
-                "location": "structure_rework:jungle_temple/schematic/pieces/3x2/chest_decor",
+                "location": "structure_rework:jungle_temple/schematic/pieces/3x2/treasure/chest_decor",
                 "processors": "structure_rework:jungle_temple/age",
                 "projection": "rigid"
             }
@@ -22,7 +22,7 @@
             "weight": 1,
             "element": {
                 "element_type": "single_pool_element",
-                "location": "structure_rework:jungle_temple/schematic/pieces/3x2/trapped_chest",
+                "location": "structure_rework:jungle_temple/schematic/pieces/3x2/treasure/chest_pillars",
                 "processors": "structure_rework:jungle_temple/age",
                 "projection": "rigid"
             }
@@ -31,7 +31,16 @@
             "weight": 1,
             "element": {
                 "element_type": "single_pool_element",
-                "location": "structure_rework:jungle_temple/schematic/pieces/3x2/chest_pillars",
+                "location": "structure_rework:jungle_temple/schematic/pieces/3x2/treasure/trapped_chest_1",
+                "processors": "structure_rework:jungle_temple/age",
+                "projection": "rigid"
+            }
+        },
+        {
+            "weight": 1,
+            "element": {
+                "element_type": "single_pool_element",
+                "location": "structure_rework:jungle_temple/schematic/pieces/3x2/treasure/trapped_chest_2",
                 "processors": "structure_rework:jungle_temple/age",
                 "projection": "rigid"
             }
