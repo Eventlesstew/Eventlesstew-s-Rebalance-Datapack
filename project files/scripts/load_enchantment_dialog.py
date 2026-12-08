@@ -5,6 +5,7 @@ import copy
 
 BUTTON_WIDTH = 100
 enchant_dialog_path = "data/event_rebalance/dialog/enchantments"
+enchant_book_path = "data/event_rebalance/dialog/enchanted_books"
 dialog_template_path = "project files/scripts/enchantment_dialog_template.json"
 enchant_list = []
 
@@ -13,6 +14,11 @@ situational_damage_enchants = ["smite", "bane_of_arthropods"]
 dialog_template = {}
 list_template = {}
 exclusive_categories = ["durability", "damage", "armor"]
+
+enchanted_book_function_path = (
+    "data/event_rebalance/function/items/enchanted_book/dialog.mcfunction"
+)
+enchanted_book_function = ""
 with open(dialog_template_path, "r") as f:
     dialog_template = json.loads(f.read())
 with open(enchant_dialog_path + ".json", "r") as f:
@@ -339,5 +345,40 @@ for enchant_n, enchant in enumerate(enchant_list):
         with open(enchant_file_path + str(i) + ".json", "w") as f:
             f.write(json.dumps(enchant_dialog, indent=4))
 
+        enchant_dialog["columns"] = 1
+        enchant_dialog["pause"] = False
+
+        enchant_dialog["actions"].pop(2)
+        enchant_dialog["actions"].pop(0)
+        enchant_dialog["actions"].append(
+            {
+                "label": {"translate": "dialog.enchantment.external_title"},
+                "action": {
+                    "type": "show_dialog",
+                    "dialog": "event_rebalance:enchantments",
+                },
+                "width": BUTTON_WIDTH,
+            }
+        )
+
+        enchant_book_file_path = enchant_book_path + "/" + enchant + "/"
+        pathlib.Path(enchant_book_file_path).mkdir(parents=True, exist_ok=True)
+        with open(enchant_book_file_path + str(i) + ".json", "w") as f:
+            f.write(json.dumps(enchant_dialog, indent=4))
+
+        enchanted_book_function += (
+            "\n"
+            + 'execute if items entity @s weapon.* enchanted_book[enchantments={"'
+            + data_file["namespace"]
+            + '":'
+            + str(i)
+            + "}] run dialog show @s event_rebalance:enchanted_books/"
+            + enchant
+            + "/"
+            + str(i)
+        )
+
+with open(enchanted_book_function_path, "w") as f:
+    f.write(enchanted_book_function)
 # with open(enchant_dialog_path + ".json", "w") as f:
 #    f.write(json.dumps(list_template, indent=4))

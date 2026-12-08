@@ -97,7 +97,7 @@
         "event_rebalance:enchantments/fragility_curse/1"
     ],
     
-    "pause": false,
+    "pause": true,
     "can_close_with_escape": true,
     "exit_action": {
         "action": {

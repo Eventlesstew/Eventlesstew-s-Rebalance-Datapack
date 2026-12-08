@@ -1,0 +1,137 @@
+{
+    "type": "multi_action",
+    "title": {
+        "translate": "dialog.enchantment.title"
+    },
+    "external_title": {
+        "translate": "enchantment.minecraft.bane_of_arthropods",
+        "extra": [
+            " ",
+            {
+                "translate": "enchantment.level.5"
+            }
+        ]
+    },
+    "body": [
+        {
+            "type": "item",
+            "item": {
+                "id": "enchanted_book",
+                "components": {
+                    "stored_enchantments": {
+                        "minecraft:bane_of_arthropods": 5
+                    }
+                }
+            },
+            "description": {
+                "translate": "enchantment.minecraft.bane_of_arthropods",
+                "extra": [
+                    " ",
+                    {
+                        "translate": "enchantment.level.5"
+                    }
+                ]
+            },
+            "width": 24
+        },
+        {
+            "type": "minecraft:plain_message",
+            "contents": {
+                "translate": "dialog.enchant.bane_of_arthropods.description.5",
+                "extra": [
+                    " ",
+                    {
+                        "translate": "dialog.enchant.bane_of_arthropods.description.category"
+                    },
+                    " ",
+                    {
+                        "translate": "dialog.enchant.bane_of_arthropods.description.category_post"
+                    }
+                ]
+            },
+            "width": 300
+        },
+        {
+            "type": "minecraft:plain_message",
+            "contents": {
+                "translate": "dialog.enchantment.supported",
+                "extra": [
+                    " ",
+                    {
+                        "translate": "dialog.enchant.bane_of_arthropods.supported"
+                    }
+                ]
+            },
+            "width": 300
+        },
+        {
+            "type": "minecraft:plain_message",
+            "contents": {
+                "translate": "dialog.enchantment.exclusive",
+                "extra": [
+                    " ",
+                    {
+                        "translate": "dialog.enchant.bane_of_arthropods.conflicts"
+                    }
+                ],
+                "hover_event": {
+                    "action": "show_text",
+                    "value": {
+                        "translate": "dialog.enchant.conflict_category.damage"
+                    }
+                }
+            },
+            "width": 300
+        }
+    ],
+    "actions": [
+        {
+            "label": {
+                "translate": "dialog.enchantment.level.max"
+            },
+            "action": {
+                "type": "show_dialog",
+                "dialog": "event_rebalance:enchantments/bane_of_arthropods/5"
+            },
+            "width": 100
+        },
+        {
+            "label": {
+                "translate": "dialog.enchantment.level",
+                "extra": [
+                    " ",
+                    {
+                        "translate": "enchantment.level.4"
+                    }
+                ]
+            },
+            "action": {
+                "type": "show_dialog",
+                "dialog": "event_rebalance:enchantments/bane_of_arthropods/4"
+            },
+            "width": 100
+        },
+        {
+            "label": {
+                "translate": "dialog.enchantment.external_title"
+            },
+            "action": {
+                "type": "show_dialog",
+                "dialog": "event_rebalance:enchantments"
+            },
+            "width": 100
+        }
+    ],
+    "columns": 1,
+    "pause": false,
+    "can_close_with_escape": true,
+    "exit_action": {
+        "action": {
+            "type": "show_dialog",
+            "dialog": "event_rebalance:enchantments"
+        },
+        "label": {
+            "translate": "gui.back"
+        }
+    }
+}

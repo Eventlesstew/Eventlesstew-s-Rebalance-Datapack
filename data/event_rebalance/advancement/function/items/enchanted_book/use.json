@@ -1,0 +1,21 @@
+{
+  "criteria": {
+    "using_magnet": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "item": {
+          "items": "enchanted_book"
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "using_magnet"
+    ]
+  ],
+	"rewards": {
+		"function": "event_rebalance:items/enchanted_book/use"
+	},
+  "sends_telemetry_event": true
+}

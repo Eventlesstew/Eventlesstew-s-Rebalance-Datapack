@@ -153,7 +153,7 @@
             "width": 100
         }
     ],
-    "columns": 3,
+    "columns": 1,
     "pause": false,
     "can_close_with_escape": true,
     "exit_action": {

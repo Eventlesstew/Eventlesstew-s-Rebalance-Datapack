@@ -26,7 +26,7 @@
     "actions": [
     ],
     "columns": 3,
-    "pause": false,
+    "pause": true,
     "can_close_with_escape": true,
     "exit_action": {
         "action": {

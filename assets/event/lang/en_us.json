@@ -390,6 +390,7 @@
     "dialog.enchant.bane_of_arthropods.description.5": "§e+12§r Damage against",
     "dialog.enchant.bane_of_arthropods.description.category": "§eArthropod§r",
     "dialog.enchant.bane_of_arthropods.description.post": "mobs, then to all mobs 3 seconds after killing one",
+    "dialog.enchant.bane_of_arthropods.tooltip":"Arthropod Mobs: Spider, Cave Spider, Silverfish, Endermite, Bee, Slime and Magma Cube",
     "dialog.enchant.bane_of_arthropods.supported":"Any Weapon",
     "dialog.enchant.bane_of_arthropods.conflicts":"#Damage",
 
@@ -744,10 +745,10 @@
     "dialog.enchant.smite.description.4": "§e+6.5§r Damage against",
     "dialog.enchant.smite.description.5": "§e+8§r Damage against",
     "dialog.enchant.smite.description.category": "§eUndead§r",
-    "dialog.enchant.smite.description.post": "mobs",
+    "dialog.enchant.smite.description.category_post": "mobs",
     "dialog.enchant.smite.supported":"Any Weapon or Wolf Armor",
     "dialog.enchant.smite.conflicts":"#Damage",
-    "dialog.enchant.smite.tooltip":"Affected Mobs: Zombies, Drowned, Husks, Frostbites, Zombie Villagers, Zombified Piglins, Zoglins, Zombie Horses, Camel Husks, Zombie Nautiluses, Skeletons, Strays, Bogged, Parched, Wither Skeletons, Skeleton Horses, Phantoms, Wither",
+    "dialog.enchant.smite.tooltip":"Undead Mobs: Zombie, Drowned, Husk, Frostbite, Zombie Villager, Zombified Piglin, Zoglin, Zombie Horse, Camel Husk, Zombie Nautilus, Skeleton, Stray, Bogged, Parched, Wither Skeleton, Skeleton Horse, Phantom, Wither",
     
     "dialog.enchant.soul_speed.description.1": "Temporarily grants §eSpeed II§r on kill. §e+50%§r Speed on Soul Sand",
     "dialog.enchant.soul_speed.description.2": "Temporarily grants §eSpeed III§r on kill. §e+75%§r Speed on Soul Sand",
