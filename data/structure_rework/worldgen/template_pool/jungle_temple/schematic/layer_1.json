@@ -8,6 +8,24 @@
                 "processors": "structure_rework:jungle_temple/age",
                 "projection": "rigid"
             }
+        },
+        {
+            "weight": 1,
+            "element": {
+                "element_type": "single_pool_element",
+                "location": "structure_rework:jungle_temple/schematic/layer_1/2",
+                "processors": "structure_rework:jungle_temple/age",
+                "projection": "rigid"
+            }
+        },
+        {
+            "weight": 1,
+            "element": {
+                "element_type": "single_pool_element",
+                "location": "structure_rework:jungle_temple/schematic/layer_1/3",
+                "processors": "structure_rework:jungle_temple/age",
+                "projection": "rigid"
+            }
         }
     ],
     "fallback": "structure_rework:jungle_temple/schematic/layer_1"

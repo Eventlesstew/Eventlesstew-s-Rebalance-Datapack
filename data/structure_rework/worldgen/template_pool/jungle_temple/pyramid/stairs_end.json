@@ -6,7 +6,8 @@
                 "element_type": "single_pool_element",
                 "location": "structure_rework:jungle_temple/pyramid/stairs_end",
                 "processors": "structure_rework:jungle_temple/age",
-                "projection": "rigid"
+                "projection": "rigid",
+                "override_liquid_settings": "apply_waterlogging"
             }
         }
     ],

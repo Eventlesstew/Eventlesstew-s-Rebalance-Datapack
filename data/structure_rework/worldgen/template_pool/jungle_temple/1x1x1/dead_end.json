@@ -13,15 +13,6 @@
             "weight": 1,
             "element": {
                 "element_type": "single_pool_element",
-                "location": "structure_rework:jungle_temple/1x1x1/dead_end/chest",
-                "processors": "structure_rework:jungle_temple/age",
-                "projection": "rigid"
-            }
-        },
-        {
-            "weight": 1,
-            "element": {
-                "element_type": "single_pool_element",
                 "location": "structure_rework:jungle_temple/1x1x1/dead_end/chest_tripwire_front_dispensers",
                 "processors": "structure_rework:jungle_temple/age",
                 "projection": "rigid"
