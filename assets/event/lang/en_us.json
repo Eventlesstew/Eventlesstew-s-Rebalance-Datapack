@@ -389,7 +389,7 @@
     "dialog.enchant.bane_of_arthropods.description.4": "§e+10§r Damage against",
     "dialog.enchant.bane_of_arthropods.description.5": "§e+12§r Damage against",
     "dialog.enchant.bane_of_arthropods.description.category": "§eArthropod Mobs,§r",
-    "dialog.enchant.bane_of_arthropods.description.post": "then to all mobs 3 seconds after killing one",
+    "dialog.enchant.bane_of_arthropods.description.category_post": "then to all mobs 3 seconds after killing one",
     "dialog.enchant.bane_of_arthropods.tooltip":"§eArthropod Mobs:§r Spider, Cave Spider, Silverfish, Endermite, Bee, Slime and Magma Cube",
     "dialog.enchant.bane_of_arthropods.supported":"Any Weapon",
     "dialog.enchant.bane_of_arthropods.conflicts":"#Damage",
