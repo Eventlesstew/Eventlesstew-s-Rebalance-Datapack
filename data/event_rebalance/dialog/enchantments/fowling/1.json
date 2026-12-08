@@ -63,7 +63,13 @@
                     {
                         "translate": "dialog.enchant.fowling.conflicts"
                     }
-                ]
+                ],
+                "hover_event": {
+                    "action": "show_text",
+                    "value": {
+                        "translate": "dialog.enchant.conflict_category.damage"
+                    }
+                }
             },
             "width": 300
         }
@@ -71,7 +77,7 @@
     "actions": [
         {
             "label": {
-                "translate": "enchantment.minecraft.smite",
+                "translate": "enchantment.minecraft.bane_of_arthropods",
                 "extra": [
                     " ",
                     {
@@ -81,7 +87,7 @@
             },
             "action": {
                 "type": "show_dialog",
-                "dialog": "event_rebalance:enchantments/smite/1"
+                "dialog": "event_rebalance:enchantments/bane_of_arthropods/1"
             },
             "width": 100
         },

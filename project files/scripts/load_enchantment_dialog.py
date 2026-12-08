@@ -9,6 +9,7 @@ dialog_template_path = "project files/scripts/enchantment_dialog_template.json"
 enchant_list = []
 
 prot_enchants = ["protection", "barrier", "lightweight", "regrow"]
+situational_damage_enchants = ["smite", "bane_of_arthropods"]
 dialog_template = {}
 list_template = {}
 exclusive_categories = ["durability", "damage", "armor"]
@@ -18,7 +19,6 @@ with open(enchant_dialog_path + ".json", "r") as f:
     list_template = json.loads(f.read())
 
 for i in list_template["dialogs"]:
-    print(i.split("/")[1])
     enchant_list.append(i.split("/")[1])
 
 
@@ -46,6 +46,7 @@ def get_enchantment_file(enchant: str):
 
 for enchant_n, enchant in enumerate(enchant_list):
     data_file = get_enchantment_file(enchant)
+    print(enchant)
 
     enchant_dialog = copy.deepcopy(dialog_template)
 
@@ -108,8 +109,20 @@ for enchant_n, enchant in enumerate(enchant_list):
                 },
                 "width": 3 * BUTTON_WIDTH,
             }
-
-        if enchant in prot_enchants:
+        elif enchant in situational_damage_enchants:
+            enchant_dialog["body"][1]["contents"]["extra"] = [
+                " ",
+                {
+                    "translate": "dialog.enchant." + enchant + ".description.category",
+                },
+                " ",
+                {
+                    "translate": "dialog.enchant."
+                    + enchant
+                    + ".description.category_post",
+                },
+            ]
+        elif enchant in prot_enchants:
             enchant_dialog["body"].append(
                 {
                     "type": "minecraft:plain_message",
@@ -155,11 +168,10 @@ for enchant_n, enchant in enumerate(enchant_list):
 
             exclusive_set = data_file["exclusive_set"]
 
-            if type(exclusive_set) == "str":
-                print(data_file["exclusive_set"].split("/")[-1])
-                exclusive_category = data_file["exclusive_set"].split("/")[-1]
-
-                if exclusive_categories.has(exclusive_category):
+            if type(exclusive_set) is str:
+                exclusive_category = exclusive_set.split("/")[-1]
+                print(exclusive_category)
+                if exclusive_category in exclusive_categories:
                     exclusive_contents["hover_event"] = {
                         "action": "show_text",
                         "value": {

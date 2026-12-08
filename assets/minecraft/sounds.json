@@ -302,6 +302,34 @@
         ],
         "subtitle": "subtitles.enchant.smite"
     },
+    "enchant.bane_of_arthropods.activate":{
+        "sounds":[ 
+            {"name":"event:enchant/smite/smite1"},
+            {"name":"event:enchant/smite/smite2"},
+            {"name":"event:enchant/smite/smite3"}
+        ],
+        "subtitle": "subtitles.enchant.bane_of_arthropods.activate"
+    },
+    "enchant.bane_of_arthropods.attack":{
+        "sounds":[ 
+            {"name":"event:enchant/puncture/puncture1"},
+            {"name":"event:enchant/puncture/puncture2"},
+            {"name":"event:enchant/puncture/puncture3"},
+            {"name":"event:enchant/puncture/puncture4"}
+        ],
+        "subtitle": "subtitles.enchant.bane_of_arthropods.attack"
+    },
+    "enchant.bane_of_arthropods.deactivate":{
+        "sounds":[ 
+            {"name":"block/cobweb/step1"},
+            {"name":"block/cobweb/step2"},
+            {"name":"block/cobweb/step3"},
+            {"name":"block/cobweb/step4"},
+            {"name":"block/cobweb/step5"},
+            {"name":"block/cobweb/step6"}
+        ],
+        "subtitle": "subtitles.enchant.bane_of_arthropods.deactivate"
+    },
     "enchant.valor":{"sounds":[ 
         {"name":"event:enchant/valor/valor1"},
         {"name":"event:enchant/valor/valor2"},

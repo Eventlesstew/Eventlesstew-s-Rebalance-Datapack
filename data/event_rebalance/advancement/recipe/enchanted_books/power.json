@@ -5,7 +5,10 @@
       "conditions": {
         "items": [
           {
-            "items": "brick"
+            "items": [
+              "clay_ball",
+              "brick"
+            ]
           }
         ]
       },

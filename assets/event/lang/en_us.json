@@ -304,7 +304,7 @@
     "dialog.enchantment.exclusive": "§cExclusive With:§r",
     "dialog.enchant.full_armor": "On §eFull Armor§r or §eAnimal Armor§r:",
 
-    "dialog.enchant.conflict_category.damage":"Power, Frenzy, Puncture, Valor, Combo, Brutality, Dynamo, Density, Quick Charge, Smite, Fowling, Impaling, Channeling",
+    "dialog.enchant.conflict_category.damage":"Power, Frenzy, Puncture, Valor, Combo, Brutality, Dynamo, Density, Quick Charge, Smite, Bane of Arthropods, Fowling, Impaling, Channeling",
     "dialog.enchant.conflict_category.armor":"Protection, Lightweight, Regrow, Barrier, Feather Falling, Galloping",
     "dialog.enchant.conflict_category.durability":"Unbreaking, Mending, Auto-Repair, Crystallization, Eternity, Conserve, Infinity",
     
@@ -382,6 +382,16 @@
     "dialog.enchant.dynamo.description.5.c": "§e+0.5§r damage within §e16-50§r Blocks per Second",
     "dialog.enchant.dynamo.supported":"Axes, Hammers, Spears and Mace",
     "dialog.enchant.dynamo.conflicts":"#Damage",
+
+    "dialog.enchant.bane_of_arthropods.description.1": "§e+4§r Damage for 3 seconds after killing an",
+    "dialog.enchant.bane_of_arthropods.description.2": "§e+6§r Damage for 3 seconds after killing an",
+    "dialog.enchant.bane_of_arthropods.description.3": "§e+8§r Damage for 3 seconds after killing an",
+    "dialog.enchant.bane_of_arthropods.description.4": "§e+10§r Damage for 3 seconds after killing an",
+    "dialog.enchant.bane_of_arthropods.description.5": "§e+12§r Damage for 3 seconds after killing an",
+    "dialog.enchant.bane_of_arthropods.description.category": "§eArthropod§r",
+    "dialog.enchant.bane_of_arthropods.description.post": "mob",
+    "dialog.enchant.bane_of_arthropods.supported":"Any Weapon",
+    "dialog.enchant.bane_of_arthropods.conflicts":"#Damage",
 
     "enchantment.event.brutality": "Brutality",
     "dialog.enchant.brutality.description.1": "§e+4§r Damage, but attacking inflicts §c+1§r magic self-damage",
@@ -728,13 +738,16 @@
     "dialog.enchant.riptide.supported":"Tridents",
     "dialog.enchant.riptide.conflicts":"Loyalty",
 
-    "dialog.enchant.smite.description.1": "§e+2§r Damage against Undead mobs",
-    "dialog.enchant.smite.description.2": "§e+3.5§r Damage against Undead mobs",
-    "dialog.enchant.smite.description.3": "§e+5§r Damage against Undead mobs",
-    "dialog.enchant.smite.description.4": "§e+6.5§r Damage against Undead mobs",
-    "dialog.enchant.smite.description.5": "§e+8§r Damage against Undead mobs",
+    "dialog.enchant.smite.description.1": "§e+2§r Damage against",
+    "dialog.enchant.smite.description.2": "§e+3.5§r Damage against",
+    "dialog.enchant.smite.description.3": "§e+5§r Damage against",
+    "dialog.enchant.smite.description.4": "§e+6.5§r Damage against",
+    "dialog.enchant.smite.description.5": "§e+8§r Damage against",
+    "dialog.enchant.smite.description.category": "§eUndead§r",
+    "dialog.enchant.smite.description.post": "mobs",
     "dialog.enchant.smite.supported":"Any Weapon or Wolf Armor",
     "dialog.enchant.smite.conflicts":"#Damage",
+    "dialog.enchant.smite.tooltip":"Affected Mobs: Zombies, Drowned, Husks, Frostbites, Zombie Villagers, Zombified Piglins, Zoglins, Zombie Horses, Camel Husks, Zombie Nautiluses, Skeletons, Strays, Bogged, Parched, Wither Skeletons, Skeleton Horses, Phantoms, Wither",
     
     "dialog.enchant.soul_speed.description.1": "Temporarily grants §eSpeed II§r on kill. §e+50%§r Speed on Soul Sand",
     "dialog.enchant.soul_speed.description.2": "Temporarily grants §eSpeed III§r on kill. §e+75%§r Speed on Soul Sand",
@@ -1211,6 +1224,9 @@
     "subtitles.entity.creaking.darkness":"Creaking inflicted Darkness",
     "subtitles.entity.glow_squid.squirt": "Glow Squid shoots phosphor",
 
+    "subtitles.enchant.bane_of_arthropods.activate": "Bane Activates",
+    "subtitles.enchant.bane_of_arthropods.attack": "Bane Attack",
+    "subtitles.enchant.bane_of_arthropods.deactivate": "Bane Deactivates",
     "subtitles.enchant.brutality": "Brutal Attack",
     "subtitles.enchant.power.melee": "Powered Attack",
     "subtitles.enchant.power.ranged": "Powered Shot",

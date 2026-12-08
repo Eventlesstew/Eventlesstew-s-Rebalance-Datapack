@@ -51,6 +51,38 @@
 				]
 			}
 		},
+		"bane_of_arthropods": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"predicates": {
+							"enchantments": [
+								{
+									"enchantments": "bane_of_arthropods"
+								}
+							]
+						}
+					}
+				]
+			}
+		},
+		"bane_of_arthropods_book": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"predicates": {
+							"stored_enchantments": [
+								{
+									"enchantments": "bane_of_arthropods"
+								}
+							]
+						}
+					}
+				]
+			}
+		},
 		"protection": {
 			"trigger": "minecraft:inventory_changed",
 			"conditions": {
@@ -2279,16 +2311,6 @@
 				]
 			}
 		},
-		"punch_scroll": {
-			"trigger": "minecraft:inventory_changed",
-			"conditions": {
-				"items": [
-					{
-						"items": "#event_rebalance:custom_item/scroll/punch"
-					}
-				]
-			}
-		},
 		"respiration_scroll": {
 			"trigger": "minecraft:inventory_changed",
 			"conditions": {
@@ -2394,6 +2416,10 @@
 	},	
 	"requirements": [
 		[
+			"bane_of_arthropods",
+			"bane_of_arthropods_book"
+		],
+		[
 			"protection",
 			"protection_book"
 		],
@@ -2483,8 +2509,7 @@
 		],
 		[
 			"punch",
-			"punch_book",
-			"punch_scroll"
+			"punch_book"
 		],
 		[
 			"infinity",

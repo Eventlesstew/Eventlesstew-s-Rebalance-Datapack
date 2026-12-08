@@ -77,7 +77,13 @@
                     {
                         "translate": "dialog.enchant.dynamo.conflicts"
                     }
-                ]
+                ],
+                "hover_event": {
+                    "action": "show_text",
+                    "value": {
+                        "translate": "dialog.enchant.conflict_category.damage"
+                    }
+                }
             },
             "width": 300
         }

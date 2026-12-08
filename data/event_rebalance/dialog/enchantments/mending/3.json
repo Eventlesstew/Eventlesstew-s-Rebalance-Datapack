@@ -63,7 +63,13 @@
                     {
                         "translate": "dialog.enchant.mending.conflicts"
                     }
-                ]
+                ],
+                "hover_event": {
+                    "action": "show_text",
+                    "value": {
+                        "translate": "dialog.enchant.conflict_category.durability"
+                    }
+                }
             },
             "width": 300
         }

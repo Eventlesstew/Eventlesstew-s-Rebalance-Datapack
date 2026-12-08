@@ -63,7 +63,13 @@
                     {
                         "translate": "dialog.enchant.galloping.conflicts"
                     }
-                ]
+                ],
+                "hover_event": {
+                    "action": "show_text",
+                    "value": {
+                        "translate": "dialog.enchant.conflict_category.armor"
+                    }
+                }
             },
             "width": 300
         }

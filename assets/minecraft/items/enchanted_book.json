@@ -78,60 +78,6 @@
             },
             {
                 "when": {
-                    "bane_of_arthropods": 1
-                },
-                "model": {
-                    "type": "model",
-                    "model": "event:item/enchanted_book/removed"
-                }
-            },
-            {
-                "when": {
-                    "bane_of_arthropods": 2
-                },
-                "model": {
-                    "type": "model",
-                    "model": "event:item/enchanted_book/removed"
-                }
-            },
-            {
-                "when": {
-                    "bane_of_arthropods": 3
-                },
-                "model": {
-                    "type": "model",
-                    "model": "event:item/enchanted_book/removed"
-                }
-            },
-            {
-                "when": {
-                    "bane_of_arthropods": 4
-                },
-                "model": {
-                    "type": "model",
-                    "model": "event:item/enchanted_book/removed"
-                }
-            },
-            {
-                "when": {
-                    "bane_of_arthropods": 5
-                },
-                "model": {
-                    "type": "composite",
-                    "models": [
-                        {
-                            "type": "model",
-                            "model": "event:item/enchanted_book/removed"
-                        },
-                        {
-                            "type": "model",
-                            "model": "event:item/book_mark"
-                        }
-                    ]
-                }
-            },
-            {
-                "when": {
                     "breach": 1
                 },
                 "model": {
@@ -501,6 +447,60 @@
                         {
                             "type": "model",
                             "model": "event:item/enchanted_book/avarice_curse"
+                        },
+                        {
+                            "type": "model",
+                            "model": "event:item/book_mark"
+                        }
+                    ]
+                }
+            },
+            {
+                "when": {
+                    "bane_of_arthropods": 1
+                },
+                "model": {
+                    "type": "model",
+                    "model": "event:item/enchanted_book/bane_of_arthropods"
+                }
+            },
+            {
+                "when": {
+                    "bane_of_arthropods": 2
+                },
+                "model": {
+                    "type": "model",
+                    "model": "event:item/enchanted_book/bane_of_arthropods"
+                }
+            },
+            {
+                "when": {
+                    "bane_of_arthropods": 3
+                },
+                "model": {
+                    "type": "model",
+                    "model": "event:item/enchanted_book/bane_of_arthropods"
+                }
+            },
+            {
+                "when": {
+                    "bane_of_arthropods": 4
+                },
+                "model": {
+                    "type": "model",
+                    "model": "event:item/enchanted_book/bane_of_arthropods"
+                }
+            },
+            {
+                "when": {
+                    "bane_of_arthropods": 5
+                },
+                "model": {
+                    "type": "composite",
+                    "models": [
+                        {
+                            "type": "model",
+                            "model": "event:item/enchanted_book/bane_of_arthropods"
                         },
                         {
                             "type": "model",

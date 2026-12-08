@@ -12,7 +12,8 @@
     "event_rebalance:combo",
     "event_rebalance:brutality",
     "event_rebalance:puncture",
-    "quick_charge"
+    "quick_charge",
+    "bane_of_arthropods"
   ],
   "replace": true
 }

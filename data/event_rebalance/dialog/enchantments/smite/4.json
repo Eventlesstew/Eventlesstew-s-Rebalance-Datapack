@@ -37,7 +37,17 @@
         {
             "type": "minecraft:plain_message",
             "contents": {
-                "translate": "dialog.enchant.smite.description.4"
+                "translate": "dialog.enchant.smite.description.4",
+                "extra": [
+                    " ",
+                    {
+                        "translate": "dialog.enchant.smite.description.category"
+                    },
+                    " ",
+                    {
+                        "translate": "dialog.enchant.smite.description.category_post"
+                    }
+                ]
             },
             "width": 300
         },
@@ -63,7 +73,13 @@
                     {
                         "translate": "dialog.enchant.smite.conflicts"
                     }
-                ]
+                ],
+                "hover_event": {
+                    "action": "show_text",
+                    "value": {
+                        "translate": "dialog.enchant.conflict_category.damage"
+                    }
+                }
             },
             "width": 300
         }
@@ -103,7 +119,7 @@
         },
         {
             "label": {
-                "translate": "enchantment.event.fowling",
+                "translate": "enchantment.minecraft.bane_of_arthropods",
                 "extra": [
                     " ",
                     {
@@ -113,7 +129,7 @@
             },
             "action": {
                 "type": "show_dialog",
-                "dialog": "event_rebalance:enchantments/fowling/4"
+                "dialog": "event_rebalance:enchantments/bane_of_arthropods/4"
             },
             "width": 100
         },

@@ -20,6 +20,7 @@ scoreboard objectives add on_a_rail.start.z dummy
 scoreboard objectives add on_a_rail.start.dist dummy
 scoreboard objectives add event.reset_items trigger
 scoreboard objectives add balance.squeeze_active dummy
+scoreboard objectives add event_rebalance.bane_of_arthropods dummy
 
 # Set values
 scoreboard players set armor_stand_eye_height static 15415
