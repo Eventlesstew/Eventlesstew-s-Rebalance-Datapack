@@ -28,11 +28,23 @@
               }
             },
             {
-              "type": "minecraft:entity_properties",
-              "entity": "attacker",
-                "predicate": {
-                "nbt": "{Tags:['event_rebalance.bane_of_arthropods']}"
-              }
+              "type": "any_of",
+              "terms": [
+                {
+                  "type": "minecraft:entity_properties",
+                  "entity": "attacker",
+                    "predicate": {
+                    "nbt": "{Tags:['event_rebalance.bane_of_arthropods']}"
+                  }
+                },
+                {
+                  "type": "entity_properties",
+                  "entity": "this",
+                  "predicate": {
+                    "entity_type": "#sensitive_to_bane_of_arthropods"
+                  }
+                }
+              ]
             }
           ]
         }
@@ -69,6 +81,25 @@
                   "nbt": "{Tags:['balance.flat_damage_enchantment_cooldown']}"
                 }
               }
+            },
+            {
+              "type": "any_of",
+              "terms": [
+                {
+                  "type": "minecraft:entity_properties",
+                  "entity": "attacker",
+                    "predicate": {
+                    "nbt": "{Tags:['event_rebalance.bane_of_arthropods']}"
+                  }
+                },
+                {
+                  "type": "entity_properties",
+                  "entity": "this",
+                  "predicate": {
+                    "entity_type": "#sensitive_to_bane_of_arthropods"
+                  }
+                }
+              ]
             }
           ]
         }
@@ -98,11 +129,23 @@
               }
             },
             {
-              "type": "minecraft:entity_properties",
-              "entity": "attacker",
-                "predicate": {
-                "nbt": "{Tags:['event_rebalance.bane_of_arthropods']}"
-              }
+              "type": "any_of",
+              "terms": [
+                {
+                  "type": "minecraft:entity_properties",
+                  "entity": "attacker",
+                    "predicate": {
+                    "nbt": "{Tags:['event_rebalance.bane_of_arthropods']}"
+                  }
+                },
+                {
+                  "type": "entity_properties",
+                  "entity": "this",
+                  "predicate": {
+                    "entity_type": "#sensitive_to_bane_of_arthropods"
+                  }
+                }
+              ]
             }
           ]
         }

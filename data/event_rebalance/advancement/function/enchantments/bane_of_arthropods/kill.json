@@ -1,6 +1,6 @@
 {
   "criteria": {
-    "block": {
+    "mainhand": {
       "trigger": "player_killed_entity",
       "conditions": {
         "entity": {
@@ -11,14 +11,48 @@
             }
         },
         "player": {
-          "type": "match_tool",
+          "type": "entity_properties",
+          "entity": "this",
           "predicate": {
-            "predicates": {
-              "enchantments": [
-                {
-                  "enchantments": "bane_of_arthropods"
+            "equipment": {
+              "mainhand": {
+                "predicates": {
+                  "enchantments": [
+                    {
+                      "enchantments": "bane_of_arthropods"
+                    }
+                  ]
                 }
-              ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "offhand": {
+      "trigger": "player_killed_entity",
+      "conditions": {
+        "entity": {
+            "type": "entity_properties",
+            "entity": "this",
+            "predicate": {
+                "entity_type": "#sensitive_to_bane_of_arthropods"
+            }
+        },
+        "player": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "equipment": {
+              "offhand": {
+                "predicates": {
+                  "enchantments": [
+                    {
+                      "enchantments": "bane_of_arthropods"
+                    }
+                  ]
+                }
+              }
             }
           }
         }
@@ -27,7 +61,8 @@
   },
   "requirements": [
     [
-      "block"
+      "mainhand",
+      "offhand"
     ]
   ],
 	"rewards": {
