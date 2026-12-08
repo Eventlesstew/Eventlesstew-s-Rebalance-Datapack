@@ -75,7 +75,7 @@
             },
             "action": {
                 "type": "show_dialog",
-                "dialog": "event_rebalance:enchantments/multishot/2"
+                "dialog": "event_rebalance:enchanted_books/multishot/2"
             },
             "width": 100
         },
@@ -91,7 +91,7 @@
             },
             "action": {
                 "type": "show_dialog",
-                "dialog": "event_rebalance:enchantments/multishot/1"
+                "dialog": "event_rebalance:enchanted_books/multishot/1"
             },
             "width": 100
         },

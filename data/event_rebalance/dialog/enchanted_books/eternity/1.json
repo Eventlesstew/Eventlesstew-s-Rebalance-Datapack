@@ -69,7 +69,7 @@
             },
             "action": {
                 "type": "show_dialog",
-                "dialog": "event_rebalance:enchantments/eternity/1"
+                "dialog": "event_rebalance:enchanted_books/eternity/1"
             },
             "width": 100
         },

@@ -50,7 +50,7 @@
             },
             "action": {
                 "type": "show_dialog",
-                "dialog": "event_rebalance:enchantments/melting/1"
+                "dialog": "event_rebalance:enchanted_books/melting/1"
             },
             "width": 100
         },

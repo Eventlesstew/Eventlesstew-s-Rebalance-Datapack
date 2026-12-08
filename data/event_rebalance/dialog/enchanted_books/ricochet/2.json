@@ -68,7 +68,7 @@
             },
             "action": {
                 "type": "show_dialog",
-                "dialog": "event_rebalance:enchantments/ricochet/3"
+                "dialog": "event_rebalance:enchanted_books/ricochet/3"
             },
             "width": 100
         },
@@ -84,7 +84,7 @@
             },
             "action": {
                 "type": "show_dialog",
-                "dialog": "event_rebalance:enchantments/ricochet/1"
+                "dialog": "event_rebalance:enchanted_books/ricochet/1"
             },
             "width": 100
         },

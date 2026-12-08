@@ -81,7 +81,7 @@
             },
             "action": {
                 "type": "show_dialog",
-                "dialog": "event_rebalance:enchantments/riptide/3"
+                "dialog": "event_rebalance:enchanted_books/riptide/3"
             },
             "width": 100
         },
@@ -97,7 +97,7 @@
             },
             "action": {
                 "type": "show_dialog",
-                "dialog": "event_rebalance:enchantments/riptide/1"
+                "dialog": "event_rebalance:enchanted_books/riptide/1"
             },
             "width": 100
         },

@@ -81,7 +81,7 @@
             },
             "action": {
                 "type": "show_dialog",
-                "dialog": "event_rebalance:enchantments/focusing/5"
+                "dialog": "event_rebalance:enchanted_books/focusing/5"
             },
             "width": 100
         },
@@ -97,7 +97,7 @@
             },
             "action": {
                 "type": "show_dialog",
-                "dialog": "event_rebalance:enchantments/focusing/3"
+                "dialog": "event_rebalance:enchanted_books/focusing/3"
             },
             "width": 100
         },

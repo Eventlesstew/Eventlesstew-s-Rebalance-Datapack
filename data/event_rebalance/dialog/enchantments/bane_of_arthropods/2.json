@@ -150,8 +150,8 @@
             "width": 100
         }
     ],
-    "columns": 1,
-    "pause": false,
+    "columns": 3,
+    "pause": true,
     "can_close_with_escape": true,
     "exit_action": {
         "action": {

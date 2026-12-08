@@ -81,7 +81,7 @@
             },
             "action": {
                 "type": "show_dialog",
-                "dialog": "event_rebalance:enchantments/crystallization/3"
+                "dialog": "event_rebalance:enchanted_books/crystallization/3"
             },
             "width": 100
         },
@@ -97,7 +97,7 @@
             },
             "action": {
                 "type": "show_dialog",
-                "dialog": "event_rebalance:enchantments/crystallization/2"
+                "dialog": "event_rebalance:enchanted_books/crystallization/2"
             },
             "width": 100
         },

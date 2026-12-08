@@ -81,7 +81,7 @@
             },
             "action": {
                 "type": "show_dialog",
-                "dialog": "event_rebalance:enchantments/mending/3"
+                "dialog": "event_rebalance:enchanted_books/mending/3"
             },
             "width": 100
         },
@@ -97,7 +97,7 @@
             },
             "action": {
                 "type": "show_dialog",
-                "dialog": "event_rebalance:enchantments/mending/2"
+                "dialog": "event_rebalance:enchanted_books/mending/2"
             },
             "width": 100
         },

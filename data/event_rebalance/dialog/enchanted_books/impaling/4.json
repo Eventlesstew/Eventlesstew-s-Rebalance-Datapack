@@ -87,7 +87,7 @@
             },
             "action": {
                 "type": "show_dialog",
-                "dialog": "event_rebalance:enchantments/impaling/5"
+                "dialog": "event_rebalance:enchanted_books/impaling/5"
             },
             "width": 100
         },
@@ -103,7 +103,7 @@
             },
             "action": {
                 "type": "show_dialog",
-                "dialog": "event_rebalance:enchantments/impaling/3"
+                "dialog": "event_rebalance:enchanted_books/impaling/3"
             },
             "width": 100
         },

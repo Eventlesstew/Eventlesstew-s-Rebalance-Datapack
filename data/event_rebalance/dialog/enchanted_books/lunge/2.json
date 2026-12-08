@@ -81,7 +81,7 @@
             },
             "action": {
                 "type": "show_dialog",
-                "dialog": "event_rebalance:enchantments/lunge/3"
+                "dialog": "event_rebalance:enchanted_books/lunge/3"
             },
             "width": 100
         },
@@ -97,7 +97,7 @@
             },
             "action": {
                 "type": "show_dialog",
-                "dialog": "event_rebalance:enchantments/lunge/1"
+                "dialog": "event_rebalance:enchanted_books/lunge/1"
             },
             "width": 100
         },

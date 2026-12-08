@@ -81,7 +81,7 @@
             },
             "action": {
                 "type": "show_dialog",
-                "dialog": "event_rebalance:enchantments/depth_strider/3"
+                "dialog": "event_rebalance:enchanted_books/depth_strider/3"
             },
             "width": 100
         },
@@ -97,7 +97,7 @@
             },
             "action": {
                 "type": "show_dialog",
-                "dialog": "event_rebalance:enchantments/depth_strider/1"
+                "dialog": "event_rebalance:enchanted_books/depth_strider/1"
             },
             "width": 100
         },

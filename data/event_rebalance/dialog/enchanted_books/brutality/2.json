@@ -87,7 +87,7 @@
             },
             "action": {
                 "type": "show_dialog",
-                "dialog": "event_rebalance:enchantments/brutality/3"
+                "dialog": "event_rebalance:enchanted_books/brutality/3"
             },
             "width": 100
         },
@@ -103,7 +103,7 @@
             },
             "action": {
                 "type": "show_dialog",
-                "dialog": "event_rebalance:enchantments/brutality/1"
+                "dialog": "event_rebalance:enchanted_books/brutality/1"
             },
             "width": 100
         },

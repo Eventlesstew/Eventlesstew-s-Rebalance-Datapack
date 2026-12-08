@@ -64,6 +64,9 @@ for enchant_n, enchant in enumerate(enchant_list):
 
     # Iterates over the levels
     for i in range(0, data_file["max_level"]):
+        enchant_dialog["columns"] = 3
+        enchant_dialog["pause"] = True
+
         i += 1
         enchant_dialog["body"][0]["item"]["components"]["stored_enchantments"] = {
             data_file["namespace"]: i
@@ -348,8 +351,22 @@ for enchant_n, enchant in enumerate(enchant_list):
         enchant_dialog["columns"] = 1
         enchant_dialog["pause"] = False
 
+        if i < data_file["max_level"]:
+            enchant_dialog["actions"][1]["action"]["dialog"] = (
+                "event_rebalance:enchanted_books/" + enchant + "/" + str(i + 1)
+            )
+        else:
+            enchant_dialog["actions"][1]["action"]["dialog"] = (
+                "event_rebalance:enchanted_books/" + enchant + "/" + str(i)
+            )
+        if i > 1:
+            enchant_dialog["actions"][3]["action"]["dialog"] = (
+                "event_rebalance:enchanted_books/" + enchant + "/" + str(i - 1)
+            )
+
         enchant_dialog["actions"].pop(2)
         enchant_dialog["actions"].pop(0)
+
         enchant_dialog["actions"].append(
             {
                 "label": {"translate": "dialog.enchantment.external_title"},
@@ -368,7 +385,7 @@ for enchant_n, enchant in enumerate(enchant_list):
 
         enchanted_book_function += (
             "\n"
-            + 'execute if items entity @s weapon.* enchanted_book[enchantments={"'
+            + 'execute if items entity @s weapon.mainhand enchanted_book[stored_enchantments={"'
             + data_file["namespace"]
             + '":'
             + str(i)

@@ -87,7 +87,7 @@
             },
             "action": {
                 "type": "show_dialog",
-                "dialog": "event_rebalance:enchantments/power/3"
+                "dialog": "event_rebalance:enchanted_books/power/3"
             },
             "width": 100
         },
@@ -103,7 +103,7 @@
             },
             "action": {
                 "type": "show_dialog",
-                "dialog": "event_rebalance:enchantments/power/1"
+                "dialog": "event_rebalance:enchanted_books/power/1"
             },
             "width": 100
         },

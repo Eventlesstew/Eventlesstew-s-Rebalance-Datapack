@@ -14,15 +14,6 @@
                 }
             },
             {
-                "type": "set_components",
-                "components": {
-                    "use_effects": {
-                        "speed_multiplier": 0.2,
-                        "can_sprint": false
-                    }
-                }
-            },
-            {
                 "type": "set_lore",
                 "mode": "append",
                 "lore": [

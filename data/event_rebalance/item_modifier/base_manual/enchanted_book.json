@@ -1,0 +1,24 @@
+{
+    "type": "filtered",
+    "item_filter": {
+        "items": "enchanted_book"
+    },
+    "on_pass": {
+        "type": "sequence",
+        "functions": [
+            "event_rebalance:modified",
+            {
+                "type": "minecraft:set_components",
+                "components": {
+                    "blocks_attacks": {
+                        "damage_reductions": []
+                    },
+                    "use_effects": {
+                        "can_sprint": true,
+                        "speed_multiplier": 1
+                    }
+                }
+            }
+        ]
+    }
+}

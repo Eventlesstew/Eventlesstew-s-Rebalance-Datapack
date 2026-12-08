@@ -1029,6 +1029,9 @@
         "furnace_fuel":0.5,
         "enchantable":10
     },
+    "enchanted_book":{
+        "furnace_fuel":0.5
+    },
 
     "chest":{
         "furnace_fuel":8

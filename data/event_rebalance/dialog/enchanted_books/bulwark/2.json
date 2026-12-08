@@ -81,7 +81,7 @@
             },
             "action": {
                 "type": "show_dialog",
-                "dialog": "event_rebalance:enchantments/bulwark/3"
+                "dialog": "event_rebalance:enchanted_books/bulwark/3"
             },
             "width": 100
         },
@@ -97,7 +97,7 @@
             },
             "action": {
                 "type": "show_dialog",
-                "dialog": "event_rebalance:enchantments/bulwark/1"
+                "dialog": "event_rebalance:enchanted_books/bulwark/1"
             },
             "width": 100
         },

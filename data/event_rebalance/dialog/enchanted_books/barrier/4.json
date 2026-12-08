@@ -94,7 +94,7 @@
             },
             "action": {
                 "type": "show_dialog",
-                "dialog": "event_rebalance:enchantments/barrier/4"
+                "dialog": "event_rebalance:enchanted_books/barrier/4"
             },
             "width": 100
         },
@@ -110,7 +110,7 @@
             },
             "action": {
                 "type": "show_dialog",
-                "dialog": "event_rebalance:enchantments/barrier/3"
+                "dialog": "event_rebalance:enchanted_books/barrier/3"
             },
             "width": 100
         },

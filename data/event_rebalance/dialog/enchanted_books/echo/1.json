@@ -81,7 +81,7 @@
             },
             "action": {
                 "type": "show_dialog",
-                "dialog": "event_rebalance:enchantments/echo/2"
+                "dialog": "event_rebalance:enchanted_books/echo/2"
             },
             "width": 100
         },

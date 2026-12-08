@@ -62,7 +62,7 @@
             },
             "action": {
                 "type": "show_dialog",
-                "dialog": "event_rebalance:enchantments/respiration/3"
+                "dialog": "event_rebalance:enchanted_books/respiration/3"
             },
             "width": 100
         },
@@ -78,7 +78,7 @@
             },
             "action": {
                 "type": "show_dialog",
-                "dialog": "event_rebalance:enchantments/respiration/2"
+                "dialog": "event_rebalance:enchanted_books/respiration/2"
             },
             "width": 100
         },

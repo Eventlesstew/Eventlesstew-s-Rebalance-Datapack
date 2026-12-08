@@ -87,7 +87,7 @@
             },
             "action": {
                 "type": "show_dialog",
-                "dialog": "event_rebalance:enchantments/squeeze/3"
+                "dialog": "event_rebalance:enchanted_books/squeeze/3"
             },
             "width": 100
         },
@@ -103,7 +103,7 @@
             },
             "action": {
                 "type": "show_dialog",
-                "dialog": "event_rebalance:enchantments/squeeze/1"
+                "dialog": "event_rebalance:enchanted_books/squeeze/1"
             },
             "width": 100
         },

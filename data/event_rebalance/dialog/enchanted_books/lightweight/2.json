@@ -94,7 +94,7 @@
             },
             "action": {
                 "type": "show_dialog",
-                "dialog": "event_rebalance:enchantments/lightweight/3"
+                "dialog": "event_rebalance:enchanted_books/lightweight/3"
             },
             "width": 100
         },
@@ -110,7 +110,7 @@
             },
             "action": {
                 "type": "show_dialog",
-                "dialog": "event_rebalance:enchantments/lightweight/1"
+                "dialog": "event_rebalance:enchanted_books/lightweight/1"
             },
             "width": 100
         },

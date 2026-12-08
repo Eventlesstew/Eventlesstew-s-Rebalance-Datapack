@@ -100,7 +100,7 @@
             },
             "action": {
                 "type": "show_dialog",
-                "dialog": "event_rebalance:enchantments/barrier/2"
+                "dialog": "event_rebalance:enchanted_books/barrier/2"
             },
             "width": 100
         },

@@ -63,7 +63,7 @@
             },
             "action": {
                 "type": "show_dialog",
-                "dialog": "event_rebalance:enchantments/hot_rod/1"
+                "dialog": "event_rebalance:enchanted_books/hot_rod/1"
             },
             "width": 100
         },

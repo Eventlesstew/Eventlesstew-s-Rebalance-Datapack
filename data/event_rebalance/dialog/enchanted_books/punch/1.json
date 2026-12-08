@@ -81,7 +81,7 @@
             },
             "action": {
                 "type": "show_dialog",
-                "dialog": "event_rebalance:enchantments/punch/2"
+                "dialog": "event_rebalance:enchanted_books/punch/2"
             },
             "width": 100
         },

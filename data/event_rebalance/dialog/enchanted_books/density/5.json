@@ -81,7 +81,7 @@
             },
             "action": {
                 "type": "show_dialog",
-                "dialog": "event_rebalance:enchantments/density/5"
+                "dialog": "event_rebalance:enchanted_books/density/5"
             },
             "width": 100
         },
@@ -97,7 +97,7 @@
             },
             "action": {
                 "type": "show_dialog",
-                "dialog": "event_rebalance:enchantments/density/4"
+                "dialog": "event_rebalance:enchanted_books/density/4"
             },
             "width": 100
         },

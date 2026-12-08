@@ -81,7 +81,7 @@
             },
             "action": {
                 "type": "show_dialog",
-                "dialog": "event_rebalance:enchantments/felling/5"
+                "dialog": "event_rebalance:enchanted_books/felling/5"
             },
             "width": 100
         },
@@ -97,7 +97,7 @@
             },
             "action": {
                 "type": "show_dialog",
-                "dialog": "event_rebalance:enchantments/felling/3"
+                "dialog": "event_rebalance:enchanted_books/felling/3"
             },
             "width": 100
         },

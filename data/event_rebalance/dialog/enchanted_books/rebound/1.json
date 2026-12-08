@@ -81,7 +81,7 @@
             },
             "action": {
                 "type": "show_dialog",
-                "dialog": "event_rebalance:enchantments/rebound/2"
+                "dialog": "event_rebalance:enchanted_books/rebound/2"
             },
             "width": 100
         },

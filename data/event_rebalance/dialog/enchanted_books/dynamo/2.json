@@ -101,7 +101,7 @@
             },
             "action": {
                 "type": "show_dialog",
-                "dialog": "event_rebalance:enchantments/dynamo/3"
+                "dialog": "event_rebalance:enchanted_books/dynamo/3"
             },
             "width": 100
         },
@@ -117,7 +117,7 @@
             },
             "action": {
                 "type": "show_dialog",
-                "dialog": "event_rebalance:enchantments/dynamo/1"
+                "dialog": "event_rebalance:enchanted_books/dynamo/1"
             },
             "width": 100
         },

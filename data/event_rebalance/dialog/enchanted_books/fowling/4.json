@@ -87,7 +87,7 @@
             },
             "action": {
                 "type": "show_dialog",
-                "dialog": "event_rebalance:enchantments/fowling/5"
+                "dialog": "event_rebalance:enchanted_books/fowling/5"
             },
             "width": 100
         },
@@ -103,7 +103,7 @@
             },
             "action": {
                 "type": "show_dialog",
-                "dialog": "event_rebalance:enchantments/fowling/3"
+                "dialog": "event_rebalance:enchanted_books/fowling/3"
             },
             "width": 100
         },

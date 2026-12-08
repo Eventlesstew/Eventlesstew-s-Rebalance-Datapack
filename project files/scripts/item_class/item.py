@@ -24,13 +24,13 @@ with open(config_path, "r") as file:
     config = json.loads(file.read())
 
 
-def get_item_value(item_id, key: str, tier: str = ""):
+def get_item_value(item_id, key: str, tier: str = "", use_default: bool = True):
     item_data = data_file[item_id]
     default_item_data = data_file["default"]
     result = None
     if key in item_data:
         result = item_data[key]
-    elif key in default_item_data:
+    elif use_default and key in default_item_data:
         result = default_item_data[key]
 
     if isinstance(result, dict) and "_type" in result:
@@ -243,10 +243,11 @@ class item:
             components["item_name"] = {"translate": "item.event." + self.item_id}
 
         eat_speed = get_item_value(self.item_id, "eat_speed", tier)
-        components["use_effects"] = {
-            "speed_multiplier": eat_speed,
-            "can_sprint": eat_speed >= 0.5,
-        }
+        if eat_speed and eat_speed != 0.2:
+            components["use_effects"] = {
+                "speed_multiplier": eat_speed,
+                "can_sprint": eat_speed >= 0.5,
+            }
 
         enchantable = get_item_value(self.item_id, "enchantable", tier)
         if enchantable:
