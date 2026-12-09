@@ -41,7 +41,13 @@
                 "extra": [
                     " ",
                     {
-                        "translate": "dialog.enchant.bane_of_arthropods.description.category"
+                        "translate": "dialog.enchant.bane_of_arthropods.description.category",
+                        "hover_event": {
+                            "action": "show_text",
+                            "value": {
+                                "translate": "dialog.enchant.bane_of_arthropods.tooltip"
+                            }
+                        }
                     },
                     " ",
                     {

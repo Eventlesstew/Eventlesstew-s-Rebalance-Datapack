@@ -5,6 +5,7 @@ function event_rebalance:items/hammer/base_radius with storage balance.hammer_at
 function event_rebalance:items/hammer/sweep_calculate
 execute if predicate event_rebalance:item/hammer/enchantment/sharpness run function event_rebalance:items/hammer/enchantments/sharpness
 execute if predicate event_rebalance:item/hammer/enchantment/smite run function event_rebalance:items/hammer/enchantments/smite
+execute if predicate event_rebalance:item/hammer/enchantment/bane_of_arthropods run function event_rebalance:items/hammer/enchantments/bane_of_arthropods
 data modify storage balance.hammer_attack enchanted_damage set compute default float event_rebalance:items/hammer/enchanted_damage
 data modify storage balance.hammer_attack enchanted_undead_damage set compute default float event_rebalance:items/hammer/enchanted_undead_damage
 function event_rebalance:items/hammer/damage with storage balance.hammer_attack

@@ -6,6 +6,7 @@ function event_rebalance:entities/rebalance/player/bossbar_tags
 execute if entity @a[advancements={event_rebalance:husbandry/castaway=false}] run function event_rebalance:advancements/castaway/timer_tick
 execute if entity @a[advancements={event_rebalance:construction/on_a_rail=false}] run function event_rebalance:advancements/on_a_rail/tick
 
+function event_rebalance:items/enchanted_book/tick
 function event_rebalance:enchantments/bane_of_arthropods/tick
 
 execute unless score @s event.reset_items = 0 static as @a run function event_rebalance:reset_items

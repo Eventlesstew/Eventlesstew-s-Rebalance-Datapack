@@ -41,7 +41,13 @@
                 "extra": [
                     " ",
                     {
-                        "translate": "dialog.enchant.smite.description.category"
+                        "translate": "dialog.enchant.smite.description.category",
+                        "hover_event": {
+                            "action": "show_text",
+                            "value": {
+                                "translate": "dialog.enchant.smite.tooltip"
+                            }
+                        }
                     },
                     " ",
                     {

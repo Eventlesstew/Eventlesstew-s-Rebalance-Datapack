@@ -123,6 +123,12 @@ for enchant_n, enchant in enumerate(enchant_list):
                 " ",
                 {
                     "translate": "dialog.enchant." + enchant + ".description.category",
+                    "hover_event": {
+                        "action": "show_text",
+                        "value": {
+                            "translate": "dialog.enchant." + enchant + ".tooltip"
+                        },
+                    },
                 },
                 " ",
                 {
@@ -385,7 +391,7 @@ for enchant_n, enchant in enumerate(enchant_list):
 
         enchanted_book_function += (
             "\n"
-            + 'execute if items entity @s weapon.mainhand enchanted_book[stored_enchantments={"'
+            + 'execute if items entity @s weapon.* enchanted_book[stored_enchantments={"'
             + data_file["namespace"]
             + '":'
             + str(i)
