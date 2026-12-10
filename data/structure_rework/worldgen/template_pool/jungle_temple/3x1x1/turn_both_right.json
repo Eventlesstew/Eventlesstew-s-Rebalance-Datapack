@@ -4,7 +4,16 @@
             "weight": 1,
             "element": {
                 "element_type": "single_pool_element",
-                "location": "structure_rework:jungle_temple/3x1x1/turn_both_right/pieces",
+                "location": "structure_rework:jungle_temple/3x1x1/turn_both_right/pieces_1",
+                "processors": "structure_rework:jungle_temple/age",
+                "projection": "rigid"
+            }
+        },
+        {
+            "weight": 1,
+            "element": {
+                "element_type": "single_pool_element",
+                "location": "structure_rework:jungle_temple/3x1x1/turn_both_right/pieces_2",
                 "processors": "structure_rework:jungle_temple/age",
                 "projection": "rigid"
             }

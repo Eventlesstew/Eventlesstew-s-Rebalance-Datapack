@@ -1,5 +1,14 @@
 {
     "elements": [
+        {
+            "weight": 1,
+            "element": {
+                "element_type": "single_pool_element",
+                "location": "structure_rework:jungle_temple/1x2x2/bottom_forward_up/pieces",
+                "processors": "structure_rework:jungle_temple/age",
+                "projection": "rigid"
+            }
+        }
     ],
     "fallback": "structure_rework:jungle_temple/1x2x2/bottom_forward_up"
 }
