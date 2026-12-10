@@ -4,7 +4,25 @@
             "weight": 1,
             "element": {
                 "element_type": "single_pool_element",
-                "location": "structure_rework:jungle_temple/schematic/pieces/8x8/bend_treasure/button_puzzle",
+                "location": "structure_rework:jungle_temple/schematic/pieces/8x8/bend_treasure/lever_puzzle_1",
+                "processors": "structure_rework:jungle_temple/age",
+                "projection": "rigid"
+            }
+        },
+        {
+            "weight": 1,
+            "element": {
+                "element_type": "single_pool_element",
+                "location": "structure_rework:jungle_temple/schematic/pieces/8x8/bend_treasure/lever_puzzle_2",
+                "processors": "structure_rework:jungle_temple/age",
+                "projection": "rigid"
+            }
+        },
+        {
+            "weight": 1,
+            "element": {
+                "element_type": "single_pool_element",
+                "location": "structure_rework:jungle_temple/schematic/pieces/8x8/bend_treasure/lever_puzzle_3",
                 "processors": "structure_rework:jungle_temple/age",
                 "projection": "rigid"
             }
