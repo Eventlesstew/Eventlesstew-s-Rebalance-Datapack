@@ -20,6 +20,24 @@
                             "id": "poison"
                         }
                     ]
+                },
+                {
+                    "type": "item",
+                    "name": "splash_potion",
+                    "modifier": [
+                        {
+                            "type": "set_count",
+                            "count": {
+                                "type": "uniform",
+                                "max": 3,
+                                "min": 1
+                            }
+                        },
+                        {
+                            "type": "set_potion",
+                            "id": "poison"
+                        }
+                    ]
                 }
             ],
             "rolls": 1

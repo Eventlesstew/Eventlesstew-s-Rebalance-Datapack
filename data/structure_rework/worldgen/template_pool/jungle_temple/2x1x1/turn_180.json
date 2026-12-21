@@ -19,5 +19,5 @@
             }
         }
     ],
-    "fallback": "structure_rework:jungle_temple/2x1x1/zigzag_left"
+    "fallback": "structure_rework:jungle_temple/2x1x1/turn_180"
 }

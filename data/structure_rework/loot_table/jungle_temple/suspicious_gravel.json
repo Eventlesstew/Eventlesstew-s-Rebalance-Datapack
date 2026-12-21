@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:archaeology",
+  "modifier": "event_rebalance:apply_rebalance",
+  "pools": [
+    {
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "modifier": [],
+          "name": "minecraft:emerald",
+          "weight": 30
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "minecraft:chests/jungle_temple_suspicious_gravel"
+}
