@@ -1,0 +1,43 @@
+{
+  "type": "minecraft:chest",
+  "modifier": "event_rebalance:apply_rebalance",
+  "pools": [
+    {
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "type": "minecraft:uniform",
+              "max": 3,
+              "min": 1
+            }
+          },
+          "name": "minecraft:arrow",
+          "weight": 1
+        }
+      ],
+      "rolls": 1
+    },
+    {
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "modifier": {
+            "type": "minecraft:set_damage",
+            "damage": {
+                "type": "uniform",
+                "max": 0.25,
+                "min": 0.1
+            }
+          },
+          "name": "minecraft:bow",
+          "weight": 1
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "structure_rework:jungle_temple/barrel_bow"
+}
